@@ -1,0 +1,15 @@
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\bin\Debug\net8.0\Travel.Application.deps.json
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\bin\Debug\net8.0\Travel.Application.dll
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\bin\Debug\net8.0\Travel.Application.pdb
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\bin\Debug\net8.0\Travel.Domain.dll
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\bin\Debug\net8.0\Travel.Domain.pdb
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.csproj.AssemblyReference.cache
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.AssemblyInfoInputs.cache
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.AssemblyInfo.cs
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.csproj.CoreCompileInputs.cache
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.A.C926E7DF.Up2Date
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.dll
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\refint\Travel.Application.dll
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\Travel.Application.pdb
+C:\Users\YTGH1329\le_code\ClikTravel\Travel.Application\obj\Debug\net8.0\ref\Travel.Application.dll
